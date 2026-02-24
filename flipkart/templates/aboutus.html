@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Us | Fresh Grocery Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #f4f7f9;
+            color: #333;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 90vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                        url('https://images.unsplash.com/photo-1542838132-92c53300491e');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            width: 70%;
+            margin: auto;
+        }
+
+        /* SECTION GENERAL */
+        section {
+            padding: 70px 10%;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 32px;
+            color: #11998e;
+        }
+
+        /* STORY SECTION */
+        .story {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .story img {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: 0.5s;
+        }
+
+        .story img:hover {
+            transform: scale(1.05);
+        }
+
+        .story-text {
+            flex: 1;
+        }
+
+        .story-text p {
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        /* MISSION & VISION */
+        .cards {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            width: 300px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            transition: 0.4s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: #38ef7d;
+        }
+
+        /* TEAM SECTION */
+        .team {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .member {
+            text-align: center;
+            transition: 0.4s;
+        }
+
+        .member img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        .member:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @media(max-width: 768px) {
+            .story {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- HERO SECTION -->
+<div class="hero">
+    <div>
+        <h1>About Fresh Grocery Store</h1>
+        <p>Delivering farm-fresh groceries to your doorstep with quality, care, and trust.</p>
+    </div>
+</div>
+
+<!-- OUR STORY -->
+<section>
+    <h2>Our Story</h2>
+    <div class="story">
+        <img src="https://images.unsplash.com/photo-1579113800032-c38bd7635818" alt="Grocery Store">
+        <div class="story-text">
+            <p>
+                Fresh Grocery Store was founded with a simple vision – to provide high-quality,
+                fresh groceries at affordable prices. We started as a small local shop and
+                have grown into a trusted grocery partner for hundreds of families.
+            </p>
+            <p>
+                We work directly with farmers and trusted suppliers to ensure that every
+                product you receive is fresh, hygienic, and nutritious.
+            </p>
+            <p>
+                Customer satisfaction is our top priority, and we continuously improve our
+                services to meet your expectations.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- MISSION & VISION -->
+<section>
+    <h2>Our Mission & Vision</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>🌱 Our Mission</h3>
+            <p>
+                To deliver fresh, organic, and high-quality groceries
+                to every household with fast and reliable service.
+            </p>
+        </div>
+        <div class="card">
+            <h3>🚀 Our Vision</h3>
+            <p>
+                To become the most trusted grocery brand known
+                for quality, affordability, and customer happiness.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- OUR TEAM -->
+<section>
+    <h2>Meet Our Team</h2>
+    <div class="team">
+        <div class="member">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Founder">
+            <h4>Dhruvi Shah</h4>
+            <p>Founder & CEO</p>
+        </div>
+        <div class="member">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Manager">
+            <h4>Raj Patel</h4>
+            <p>Operations Manager</p>
+        </div>
+        <div class="member">
+            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Marketing Head">
+            <h4>Priya Mehta</h4>
+            <p>Marketing Head</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 Fresh Grocery Store | All Rights Reserved
+</footer>
+
+</body>
+</html>

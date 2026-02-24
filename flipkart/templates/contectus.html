@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us - Fresh Grocery</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f7fa;
+}
+
+/* HERO SECTION */
+.hero{
+    height:60vh;
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1556742400-b5a5b6c5121b");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    text-align:center;
+    animation:fadeIn 2s ease;
+}
+
+.hero h1{
+    font-size:48px;
+    letter-spacing:2px;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:18px;
+}
+
+/* CONTACT INFO CARDS */
+.contact-info{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:60px 10%;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    width:300px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,0,0,0.2);
+}
+
+.card img{
+    width:60px;
+    margin-bottom:15px;
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#11998e;
+}
+
+/* CONTACT SECTION */
+.contact-section{
+    display:flex;
+    flex-wrap:wrap;
+    padding:60px 10%;
+    gap:40px;
+    align-items:center;
+}
+
+.contact-image{
+    flex:1;
+}
+
+.contact-image img{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.contact-form{
+    flex:1;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.contact-form h2{
+    margin-bottom:20px;
+    color:#11998e;
+}
+
+.input-box{
+    margin-bottom:20px;
+}
+
+.input-box input,
+.input-box textarea{
+    width:100%;
+    padding:12px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    outline:none;
+    transition:0.3s;
+}
+
+.input-box input:focus,
+.input-box textarea:focus{
+    border-color:#11998e;
+    box-shadow:0 0 10px rgba(17,153,142,0.3);
+}
+
+textarea{
+    height:120px;
+    resize:none;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:linear-gradient(135deg,#11998e,#38ef7d);
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* MAP */
+.map{
+    margin:60px 10%;
+}
+
+.map iframe{
+    width:100%;
+    height:350px;
+    border-radius:20px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111;
+    color:white;
+}
+
+/* ANIMATION */
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+@media(max-width:768px){
+    .contact-section{
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <div>
+        <h1>Contact Fresh Grocery</h1>
+        <p>We would love to hear from you. Get in touch with us today!</p>
+    </div>
+</section>
+
+<!-- CONTACT INFO CARDS -->
+<section class="contact-info">
+    <div class="card">
+        <img src="https://img.icons8.com/fluency/96/marker.png"/>
+        <h3>Our Address</h3>
+        <p>123 Market Road,<br>Ahmedabad, Gujarat, India</p>
+    </div>
+
+    <div class="card">
+        <img src="https://img.icons8.com/fluency/96/phone.png"/>
+        <h3>Call Us</h3>
+        <p>+91 9876543210<br>+91 9123456780</p>
+    </div>
+
+    <div class="card">
+        <img src="https://img.icons8.com/fluency/96/email.png"/>
+        <h3>Email Us</h3>
+        <p>support@freshgrocery.com<br>info@freshgrocery.com</p>
+    </div>
+</section>
+
+<!-- CONTACT FORM + IMAGE -->
+<section class="contact-section">
+    
+    <div class="contact-image">
+        <img src="https://images.unsplash.com/photo-1542838132-92c53300491e" alt="Grocery Store">
+    </div>
+
+    <div class="contact-form">
+        <h2>Send Us A Message</h2>
+        <form>
+            <div class="input-box">
+                <input type="text" placeholder="Full Name" required>
+            </div>
+            <div class="input-box">
+                <input type="email" placeholder="Email Address" required>
+            </div>
+            <div class="input-box">
+                <input type="text" placeholder="Subject" required>
+            </div>
+            <div class="input-box">
+                <textarea placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit">Submit Message</button>
+        </form>
+    </div>
+
+</section>
+
+<!-- MAP -->
+<section class="map">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d117436.65176414845!2d72.5074284!3d23.0204978"
+    allowfullscreen="" loading="lazy"></iframe>
+</section>
+
+<footer>
+    © 2026 Fresh Grocery | All Rights Reserved
+</footer>
+
+</body>
+</html>
